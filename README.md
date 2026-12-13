@@ -1,3 +1,46 @@
+# Rakuxon Care
+
+The marketing website for Rakuxon Care, a UK care brand with two arms:
+
+- **Find Care**: home care for families.
+- **Care Agency**: help for people starting or growing a care business.
+
+## Pages
+
+- Home, About, Contact and FAQ.
+- Find Care, Care Businesses, Staffing and Launch Kit.
+- Services, with a page for each service.
+- Legal pages: privacy, cookies, terms, accessibility and complaints.
+- A style guide page for the design system.
+
+## Features
+
+- Content comes from one typed content layer (`lib/cms`), so it can move to a headless CMS later without changing the pages.
+- Cookie consent banner.
+- Accessible menus, dialogs and accordions built on Radix UI.
+
+## Built with
+
+- Next.js (App Router), React and TypeScript
+- Tailwind CSS
+- Radix UI and Lucide icons
+- Prettier and ESLint
+
+## Scripts
+
+```bash
+pnpm dev           # start the dev server
+pnpm build         # production build
+pnpm start         # run the production build
+pnpm lint          # lint
+pnpm typecheck     # type check
+pnpm format        # format with Prettier
+```
+
+No environment variables are needed to run it locally.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
